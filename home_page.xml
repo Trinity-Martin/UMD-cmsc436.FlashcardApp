@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/homePage"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeActivity"
+    android:background="#D7D4D4">
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/WelcomeText"
+        android:layout_marginTop="50dp"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="#000"
+        />
+
+    <TextView
+        android:id="@+id/StatsCards"
+        style="@style/TextViewStyle"
+        android:text="Cards created: 0"
+        android:layout_below="@id/welcomeText"/>
+
+    <TextView
+        android:id="@+id/StatsSessions"
+        style="@style/TextViewStyle"
+        android:text="Study sessions: 0"
+        android:layout_below="@id/StatsCards"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"/>
+
+
+
+    <Button
+        android:id="@+id/createButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/createButtonText"
+        android:textSize="40sp"
+        android:layout_marginTop="200dp"
+        android:layout_below="@+id/welcomeText"
+        android:layout_centerHorizontal="true"
+        />
+
+    <Button
+        android:id="@+id/learnButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/learnButtonText"
+        android:textSize="40sp"
+        android:layout_marginTop="40dp"
+        android:layout_below="@+id/createButton"
+        android:layout_centerHorizontal="true"
+
+        />
+
+    <TextView
+        style="@style/InstructionStyle"
+        android:text="@string/homeInstruction"
+        android:layout_below="@id/learnButton"
+        android:textSize="25sp"
+        />
+
+</RelativeLayout>

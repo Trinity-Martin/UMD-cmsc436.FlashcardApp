@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">flashcardProj</string>
+    <string name="WelcomeText">Welcome to CMSC436 FlashLearn!</string>
+    <string name="createButtonText">Create</string>
+    <string name="learnButtonText">Learn</string>
+    <string name="homeInstruction">A study aid for CMSC436 \nMade by students, for students!</string>
+    <string name="CreateInstruction">Your flashcard will be added to a database
+    along with other student made cards!</string>
+    <string name="learnInstruction">Pull a flashcard made by students
+    in the class to review course material\nGood Luck Studying!</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

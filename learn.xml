@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#D7D4D4">
+
+    <!-- 1. Progress bar at the top -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/labelFlashcard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Learn Flashcards"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:textSize="35sp"
+        android:textColor="#000"
+        android:textAlignment="center"
+        android:paddingBottom="32dp"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/textFlashcard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:text="Flashcard"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:background="#fff"
+        android:textColor="#000"
+
+        android:textAlignment="center"
+        android:layout_centerHorizontal="true"
+        android:paddingBottom="32dp"
+        android:layout_below="@+id/labelFlashcard"/>
+
+
+    <Button
+        android:id="@+id/buttonFlip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:text="Flip"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:layout_below="@id/textFlashcard"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@id/buttonFlip">
+
+
+        <Button
+            android:id="@+id/buttonPrev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="25sp"
+            android:text="&lt;"
+            android:layout_marginEnd="24dp" />
+
+        <Button
+            android:id="@+id/buttonNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="25sp"
+            android:text="&gt;" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/learnBackButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="17sp"
+        android:text="Back"
+        android:layout_below="@id/buttonFlip"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"
+        />
+
+    <ImageButton
+        android:id="@+id/shareButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/learnBackButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:background="?attr/actionModeShareDrawable"
+        android:scaleX="2"
+        android:scaleY="2" />
+
+    <TextView
+        android:id="@+id/someTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/shareButton"
+        android:layout_centerHorizontal="true"
+        android:text="Cards created so far: 0"
+        android:textSize="18sp"
+        android:layout_margin="16dp"
+        android:textColor="?android:attr/textColorPrimary" />
+
+    <TextView
+        style="@style/InstructionStyle"
+        android:id="@+id/summary"
+        android:text="@string/learnInstruction"
+        android:layout_below="@id/labelFlashcard"
+        android:layout_marginTop="475dp"
+        android:textSize="20sp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="95dp"
+        android:id="@+id/learnAd"
+        android:orientation="horizontal"
+        android:layout_below="@id/labelFlashcard"
+        android:layout_marginTop="640dp"
+        />
+
+</RelativeLayout>
